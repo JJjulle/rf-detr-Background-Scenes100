@@ -7,6 +7,7 @@
 - **Thesis paper**: [Chalmers ODR](https://odr.chalmers.se/items/532c5df2-fa51-4a82-ad39-d409bada9d90)
 - **Results from paper**: [Google Drive](https://drive.google.com/file/d/1MGh39D60ABJqpV5julFMra5O2DJtdge5/view?usp=drive_link)
 - **RF-DETR (base repo with models)**: [roboflow/rf-detr](https://github.com/roboflow/rf-detr)
+- **Ultralytics/YOLO11 implementation**: [JJjulle/ultralytics-100scenes-background](https://github.com/JJjulle/ultralytics-100scenes-background)
 - **Scenes100 label creation**: [JJjulle/Scenes100_labeling](https://github.com/JJjulle/Scenes100_labeling)
 - **Raw data frames (last 9000 frames of all Scenes100 videos)**: [Google Drive](https://drive.google.com/file/d/1EFEWIYSEXSE3RR2GWI5WgOkmDD7RQ430/view?usp=drive_link)
 
